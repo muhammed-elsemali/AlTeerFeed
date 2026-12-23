@@ -22,7 +22,7 @@ return [
     'timezone' => 'Asia/Damascus', // توقيت سوريا: تُحسب منه شارة "مفتوح الآن"
 
     'founded' => 2013,
-    'experience_years' => 14, // حسب خطة المشروع: "خبرة أكثر من 14 سنة"
+    'experience_years' => 14,
 
     // صفحة الفيسبوك (ضع الرابط هنا عندما يصبح جاهزاً)
     'facebook' => env('TEER_FACEBOOK_URL'),

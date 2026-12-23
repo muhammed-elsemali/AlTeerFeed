@@ -4,6 +4,12 @@ A full Arabic (RTL) website for **Al-Teer Feed** (الطير للأعلاف), a 
 
 The site shows the company's products, current prices, branches and sales centers, and makes it easy for farmers and traders to get in touch on WhatsApp.
 
+![Home page](docs/screenshots/home-desktop.jpg)
+
+| Home | Products | Branch |
+|---|---|---|
+| ![Home page on a phone](docs/screenshots/home-mobile.jpg) | ![Products on a phone](docs/screenshots/products-mobile.jpg) | ![Branch page on a phone](docs/screenshots/branch-mobile.jpg) |
+
 ## Features
 
 - **Products** — a page for every feed product (dairy, fattening, Extra, broiler) with its bag colour, shapes and details.
@@ -18,18 +24,21 @@ The site shows the company's products, current prices, branches and sales center
 
 ## Tech stack
 
-- Laravel 13, PHP 8.3
+- Laravel 13, PHP 8.4.1 or newer (with the GD extension)
 - MySQL
 - Blade templates, plain CSS, vanilla JavaScript
-- Feature tests with PHPUnit
+- 76 automated tests with PHPUnit
 
 ## Run it locally
 
 ```bash
+git clone https://github.com/muhammed-elsemali/AlTeerFeed.git
+cd AlTeerFeed
 composer install
 cp .env.example .env
 php artisan key:generate
-# set your MySQL database in .env, then:
+mysql -u root -e "CREATE DATABASE alteerfeed CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci"
+# change the DB_ lines in .env if your MySQL user is different
 php artisan migrate --seed
 php artisan serve
 ```
